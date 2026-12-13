@@ -132,7 +132,7 @@ footer img{height:26px;width:auto}
     </div>
     <div class="game soon">
       <h3>Tu juego aquí</h3>
-      <p>El estudio incluye juegos de ejemplo para aprender cada tipo de juego:</p>
+      <p>Descarga los <a href="#descarga">juegos de ejemplo</a> y ábrelos en el estudio para ver cómo están hechos:</p>
       <div class="refs" id="refs"></div>
     </div>
   </div>
@@ -186,11 +186,11 @@ const tg=[
 ];
 $('tgts').innerHTML=tg.map(t=>`<div class="t"><img src="img/to_${t[0]}.png" alt="" width="72" height="72"><div><h3>${t[1]}</h3><p>${t[2]}</p></div></div>`).join('');
 $('kinds').innerHTML=['Plataformas y laberintos','Juegos de tablero','Aventuras gráficas','Cartas y juegos de mesa','Terreno destructible'].map(k=>`<span>${k}</span>`).join('');
-$('refs').innerHTML=['Pong','Arkanoid','Sokoban','Plataformas','Vista cenital','Aventura','Solitario','Excavador'].map(r=>`<span>${r}</span>`).join('');
+$('refs').innerHTML=['Pong','Marcianos','Jack Exploring: Dejavu'].map(r=>`<span>${r}</span>`).join('');
 const log=[
+  ['Dic 2026','Juegos de ejemplo para descargar','Pong, Marcianos y Jack Exploring: Dejavu en un .zip, listos para abrir en el estudio y jugar.'],
   ['Dic 2026','Nueva web','Estrenamos la web de Asmazing Studio con descarga directa para Windows.'],
   ['Nov 2026','Exportación web completa','Los cinco tipos de juego ya funcionan en el navegador, con sonido PSG emulado.'],
-  ['Nov 2026','Ocho juegos de ejemplo','Pong, Arkanoid, Sokoban, plataformas, cenital, aventura, solitario y excavador, listos para estudiar.'],
   ['2026','Nace Asmazing','El sucesor de Mideas se reescribe desde cero en Rust para unir lo mejor de MSX1, MSX2 y las plataformas modernas.']
 ];
 $('log').innerHTML=log.map(l=>`<li><time>${l[0]}</time><div><h3>${l[1]}</h3><p>${l[2]}</p></div></li>`).join('');
