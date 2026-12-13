@@ -4,7 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asmazing Studio</title>
-<meta name="claude:search" content="Web de presentación de Asmazing Studio, un estudio para crear videojuegos 2D y exportarlos a MSX1, MSX2, la web o Godot 4. Muestra sus editores, plataformas de destino, juegos, novedades y un botón para descargar la versión de Windows. Fondo índigo oscuro con el logotipo de letras degradadas cian, amarillo y naranja e iconos 3D.">
+<link rel="canonical" href="https://asmazing.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asmazing.com/">
+<meta property="og:title" content="Asmazing Studio: crea tu juego 2D y juégalo en MSX, en la web y más allá">
+<meta property="og:description" content="Estudio gratuito para crear videojuegos 2D y exportarlos a MSX1, MSX2, HTML5 y Godot 4.">
+<meta property="og:image" content="https://asmazing.com/img/dejavu.png">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Asmazing Studio: diseña tu videojuego una vez y llévalo a MSX1, MSX2, la web o Godot 4. Descarga para Windows.">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,11 +53,11 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--cy);outline-offset:3p
 .cap{font-size:14px;color:var(--soft);margin-top:14px;text-align:center}
 section{padding:88px 0}
 .band{background:var(--pan)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .card{background:var(--bg);border-radius:18px;padding:22px 22px 26px}
 .card img{width:72px;height:72px;margin-bottom:10px}
 .card p{color:var(--soft);font-size:16px}
-.targets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.targets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .t{background:var(--pan);border-radius:18px;padding:22px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:start}
 .t img{width:72px;height:72px}
 .t p{color:var(--soft);font-size:16px}
@@ -82,7 +89,8 @@ section{padding:88px 0}
 footer{background:var(--deep);color:var(--soft);padding:36px 0;font-size:14px}
 footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
 footer img{height:26px;width:auto}
-@media(max-width:860px){.hero .w,.dl .w,.games{grid-template-columns:minmax(0,1fr)}.hero{padding-top:32px}.hero .w{gap:40px}nav .o{display:none}.log li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(max-width:860px){.hero .w,.dl .w,.games{grid-template-columns:minmax(0,1fr)}.hero{padding-top:32px}.hero .w{gap:40px}nav .w{gap:16px}nav a{font-size:14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.targets{grid-template-columns:minmax(0,1fr)}.log li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}.req li{grid-template-columns:minmax(0,1fr);gap:2px}nav .w{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;row-gap:8px;column-gap:18px;overflow:visible}nav .w::after{content:"";order:2;flex-basis:100%}nav .nav-btn{order:1}nav .o{order:3}}
 </style>
 </head>
 <body>
@@ -149,6 +157,7 @@ footer img{height:26px;width:auto}
     <p>Descarga la última versión para Windows y empieza a crear. Para probar las ROM de MSX te recomendamos el emulador openMSX.</p>
     <a class="btn" href="https://github.com/msxnake/asmazing/releases/latest/download/AsmazingStudio.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Descargar .exe</a>
     <div class="meta"><b>Juegos de ejemplo:</b> Pong, Arkanoid, Marcianos (con oleadas y con formación) y Jack Exploring: Dejavu, listos para abrir en el estudio y jugar con F5, y la ROM de Marcianos para MSX2 y MSX2+. <a href="https://github.com/msxnake/asmazing/releases/download/v0.1.2/juegos_asmazing_0.1.2.zip">Descargar los juegos (.zip, 220 KB)</a>.</div>
+    <div class="meta"><b>¿Windows te avisa con SmartScreen?</b> Es normal: el .exe aún no lleva firma digital. Pulsa «Más información» y luego «Ejecutar de todas formas».</div>
     <div class="meta">¿Buscas una versión anterior? Están todas en el <a href="https://github.com/msxnake/asmazing/releases">historial de versiones</a>.</div>
   </div>
   <ul class="req">
@@ -161,6 +170,7 @@ footer img{height:26px;width:auto}
 
 <footer><div class="w">
   <img src="img/logo.webp" alt="Asmazing" width="87" height="26">
+  <span><a href="https://github.com/msxnake/asmazing/releases">Versiones</a> · <a href="https://github.com/msxnake/asmazing/issues">Informar de un problema</a></span>
   <span>© 2026 Asmazing Studio · Hecho con cariño para la comunidad MSX</span>
 </div></footer>
 
