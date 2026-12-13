@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asmazing Studio</title>
+<meta name="claude:search" content="Web de presentación de Asmazing Studio, un estudio para crear videojuegos 2D y exportarlos a MSX1, MSX2, la web o Godot 4. Muestra sus editores, plataformas de destino, juegos, novedades y un botón para descargar la versión de Windows. Fondo índigo oscuro con el logotipo de letras degradadas cian, amarillo y naranja e iconos 3D.">
+<meta name="description" content="Asmazing Studio: diseña tu videojuego una vez y llévalo a MSX1, MSX2, la web o Godot 4. Descarga para Windows.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#15123a;--pan:#211c55;--deep:#0d0b26;--ink:#f6f4ff;--soft:#bdb8e6;--cy:#3dd8f7;--yl:#ffd23a;--or:#ff8a1f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,4.2vw,50px);font-weight:800;margin:18px 0 16px}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:800;margin-bottom:14px}
+h3{font-size:22px;font-weight:700;margin-bottom:6px}
+p{margin:0}
+a{color:var(--cy)}
+img{display:block;max-width:100%}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.lead{color:var(--soft);font-size:19px;max-width:38em;margin-bottom:40px}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,11,38,.92);backdrop-filter:blur(8px)}
+nav .w{display:flex;align-items:center;gap:24px;height:64px;overflow-x:auto}
+nav img{height:30px;width:auto;margin-right:auto;flex:none}
+nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;flex:none}
+nav a:hover{color:var(--yl)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--cy);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:800 19px "Baloo 2",sans-serif;padding:14px 28px 12px;border-radius:999px;background:linear-gradient(180deg,var(--yl),var(--or));color:#1d1440;text-decoration:none;box-shadow:0 5px 0 #a44a00;min-height:48px}
+.btn:hover{filter:brightness(1.08)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #a44a00}
+.btn svg{width:20px;height:20px}
+.nav-btn{padding:8px 18px 6px;font-size:15px;min-height:40px;box-shadow:0 3px 0 #a44a00}
+.hero{padding:56px 0 80px;background:radial-gradient(ellipse at 75% 40%,#2f2780 0,transparent 60%)}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center}
+.hero .logo{width:min(100%,520px)}
+.hero p{color:var(--soft);font-size:19px;max-width:30em;margin-bottom:30px}
+.meta{margin-top:16px;font-size:14px;color:var(--soft)}
+.screen{background:#000;border-radius:18px;padding:14px;box-shadow:0 0 0 6px var(--pan),0 30px 60px rgba(0,0,0,.5)}
+.screen img{width:100%;image-rendering:pixelated;border-radius:6px}
+.cap{font-size:14px;color:var(--soft);margin-top:14px;text-align:center}
+section{padding:88px 0}
+.band{background:var(--pan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px}
+.card{background:var(--bg);border-radius:18px;padding:22px 22px 26px}
+.card img{width:72px;height:72px;margin-bottom:10px}
+.card p{color:var(--soft);font-size:16px}
+.targets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.t{background:var(--pan);border-radius:18px;padding:22px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:start}
+.t img{width:72px;height:72px}
+.t p{color:var(--soft);font-size:16px}
+.t b{color:var(--yl)}
+.kinds{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.kinds span{background:var(--deep);border-radius:999px;padding:8px 18px;font-weight:700;font-size:15px}
+.games{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:stretch}
+.game{background:var(--bg);border-radius:18px;overflow:hidden}
+.game img{width:100%;image-rendering:pixelated}
+.game div{padding:20px 22px 24px}
+.game p{color:var(--soft);font-size:16px}
+.tag{display:inline-block;background:var(--cy);color:#0d0b26;font-weight:700;font-size:13px;border-radius:6px;padding:2px 8px;margin-bottom:10px}
+.soon{display:grid;place-content:center;text-align:center;gap:10px;padding:32px;border:3px dashed #3b3480;background:transparent}
+.soon p{max-width:22em}
+.refs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
+.refs span{background:var(--pan);border-radius:6px;padding:3px 10px;font-size:14px}
+.log{list-style:none;margin:0;padding:0;max-width:860px}
+.log li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:22px 0;border-top:2px solid #2e2873}
+.log time{font:800 18px "Baloo 2",sans-serif;color:var(--yl)}
+.log p{color:var(--soft);margin-top:4px}
+.dl{background:linear-gradient(135deg,#1f9fd0,#3dd8f7 45%,#ffd23a);color:#140f36}
+.dl .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.dl p{font-size:18px;margin-bottom:28px;max-width:30em}
+.dl .meta{color:#2a2260;margin-top:18px}
+.dl .meta a{color:#140f36}
+.req{list-style:none;margin:0;padding:24px 26px;background:rgba(255,255,255,.55);border-radius:18px;display:grid;gap:12px}
+.req li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px}
+.req b{font-family:"Baloo 2",sans-serif;font-size:18px}
+footer{background:var(--deep);color:var(--soft);padding:36px 0;font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer img{height:26px;width:auto}
+@media(max-width:860px){.hero .w,.dl .w,.games{grid-template-columns:minmax(0,1fr)}.hero{padding-top:32px}.hero .w{gap:40px}nav .o{display:none}.log li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+</head>
+<body>
+<nav><div class="w">
+  <img src="img/logo.webp" alt="Asmazing" width="101" height="30">
+  <a class="o" href="#editores">Editores</a>
+  <a class="o" href="#plataformas">Plataformas</a>
+  <a class="o" href="#juegos">Juegos</a>
+  <a class="o" href="#novedades">Novedades</a>
+  <a class="btn nav-btn" href="#descarga">Descargar</a>
+</div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <img class="logo" src="img/logo.webp" alt="Asmazing" width="900" height="268">
+    <h1>Diseña tu juego una vez. Juégalo en MSX, en la web y más allá.</h1>
+    <p>Asmazing Studio es un estudio completo para crear videojuegos 2D: dibujas, construyes las salas, das vida a los personajes y lo exportas a MSX1, MSX2, HTML5 o Godot 4. Es el sucesor de Mideas, reescrito desde cero en Rust.</p>
+    <a class="btn" href="#descarga"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Descargar para Windows</a>
+    <div class="meta">Gratuito · Windows 10 y 11 · Versión en desarrollo</div>
+  </div>
+  <figure style="margin:0">
+    <div class="screen"><img src="img/dejavu.png" alt="Sala de Dejavu: dos pasillos de ladrillo con una puerta, una bandera y el personaje, en un MSX2" width="520" height="396"></div>
+    <figcaption class="cap">Dejavu, un juego en desarrollo hecho con Asmazing, ejecutándose en openMSX</figcaption>
+  </figure>
+</div></header>
+
+<section id="editores" class="band"><div class="w">
+  <h2>Ocho editores, un solo proyecto</h2>
+  <p class="lead">Cada parte del juego tiene su propio editor, y todos trabajan sobre el mismo proyecto. Lo que ves al pulsar Play es exactamente lo que se exporta.</p>
+  <div class="grid" id="eds"></div>
+</div></section>
+
+<section id="plataformas"><div class="w">
+  <h2>Una idea, cuatro destinos</h2>
+  <p class="lead">Diseñas el juego sin pensar en registros ni bancos de memoria. Si apuntas a un MSX, activas su perfil y el editor te avisa de cada límite del hardware mientras trabajas.</p>
+  <div class="targets" id="tgts"></div>
+  <div class="kinds" id="kinds"></div>
+</div></section>
+
+<section id="juegos" class="band"><div class="w">
+  <h2>Hechos con Asmazing</h2>
+  <p class="lead">Juegos que se están creando con el estudio.</p>
+  <div class="games">
+    <div class="game">
+      <img src="img/dejavu.png" alt="Captura de Dejavu" width="520" height="396">
+      <div><span class="tag">MSX2 · En desarrollo</span><h3>Dejavu</h3><p>Plataformas por salas con puertas, banderas de control y peligros, compilado a ROM de MSX2.</p></div>
+    </div>
+    <div class="game soon">
+      <h3>Tu juego aquí</h3>
+      <p>El estudio incluye juegos de ejemplo para aprender cada tipo de juego:</p>
+      <div class="refs" id="refs"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="novedades"><div class="w">
+  <h2>Novedades</h2>
+  <ul class="log" id="log"></ul>
+</div></section>
+
+<section id="descarga" class="dl"><div class="w">
+  <div>
+    <h2>Descarga Asmazing Studio</h2>
+    <p>Descarga la última versión para Windows y empieza a crear. Para probar las ROM de MSX te recomendamos el emulador openMSX.</p>
+    <a class="btn" href="https://github.com/msxnake/asmazing-site/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Descargar .exe</a>
+    <div class="meta">¿Buscas una versión anterior? Están todas en el <a href="https://github.com/msxnake/asmazing-site/releases">historial de versiones</a>.</div>
+  </div>
+  <ul class="req">
+    <li><b>Sistema</b><span>Windows 10 u 11 de 64 bits</span></li>
+    <li><b>Exporta a</b><span>MSX1, MSX2, HTML5 y Godot 4</span></li>
+    <li><b>Para MSX</b><span>Emulador openMSX o un MSX real</span></li>
+    <li><b>Precio</b><span>Gratuito</span></li>
+  </ul>
+</div></section>
+
+<footer><div class="w">
+  <img src="img/logo.webp" alt="Asmazing" width="87" height="26">
+  <span>© 2026 Asmazing Studio · Hecho con cariño para la comunidad MSX</span>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const eds=[
+  ['art','Arte','Sprites, tiles y autotiles en pixel art, con capas, animaciones y cajas de colisión.'],
+  ['space','Salas y mundos','Pinta los niveles, coloca puertas, muelles, escaleras y enemigos, y conecta las pantallas.'],
+  ['entity','Entidades','Personajes y objetos hechos con componentes y máquinas de estados.'],
+  ['gameplay','Reglas','La lógica del juego en reglas sencillas del tipo «cuando pase esto, haz aquello».'],
+  ['gameflow','Flujo del juego','Presentación, menús, niveles y finales: el recorrido completo del jugador.'],
+  ['hud','Marcadores y diálogos','Vidas, puntos y cajas de diálogo con retratos que reaccionan a lo que pasa.'],
+  ['audio','Sonido','Efectos y música chiptune con el sonido del chip PSG del MSX.'],
+  ['lab','Laboratorio','Prueba el juego al instante y expórtalo a cada plataforma con un clic.']
+];
+$('eds').innerHTML=eds.map(e=>`<div class="card"><img src="img/ed_${e[0]}.png" alt="" width="72" height="72"><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join('');
+const tg=[
+  ['msx1','MSX1','Chip TMS9918A: dos colores por cada fila de 8 píxeles y <b>4 sprites por línea</b>.'],
+  ['msx2','MSX2','Chip V9938: <b>16 colores de 512</b>, 8 sprites por línea y pantalla de 256×212.'],
+  ['web','Web','Tu juego en el navegador con <b>un clic</b>, con sonido y sin límite de tamaño.'],
+  ['godot','Godot 4','Un proyecto listo para abrir y publicar en <b>Windows, consolas o móvil</b>.']
+];
+$('tgts').innerHTML=tg.map(t=>`<div class="t"><img src="img/to_${t[0]}.png" alt="" width="72" height="72"><div><h3>${t[1]}</h3><p>${t[2]}</p></div></div>`).join('');
+$('kinds').innerHTML=['Plataformas y laberintos','Juegos de tablero','Aventuras gráficas','Cartas y juegos de mesa','Terreno destructible'].map(k=>`<span>${k}</span>`).join('');
+$('refs').innerHTML=['Pong','Arkanoid','Sokoban','Plataformas','Vista cenital','Aventura','Solitario','Excavador'].map(r=>`<span>${r}</span>`).join('');
+const log=[
+  ['Dic 2026','Nueva web','Estrenamos la web de Asmazing Studio con descarga directa para Windows.'],
+  ['Nov 2026','Exportación web completa','Los cinco tipos de juego ya funcionan en el navegador, con sonido PSG emulado.'],
+  ['Nov 2026','Ocho juegos de ejemplo','Pong, Arkanoid, Sokoban, plataformas, cenital, aventura, solitario y excavador, listos para estudiar.'],
+  ['2026','Nace Asmazing','El sucesor de Mideas se reescribe desde cero en Rust para unir lo mejor de MSX1, MSX2 y las plataformas modernas.']
+];
+$('log').innerHTML=log.map(l=>`<li><time>${l[0]}</time><div><h3>${l[1]}</h3><p>${l[2]}</p></div></li>`).join('');
+}
+</script>
+</body>
+</html>
