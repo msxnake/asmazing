@@ -159,7 +159,7 @@ footer img{height:26px;width:auto}
     <h2>Descarga Asmazing Studio</h2>
     <p>Descarga la última versión para Windows y empieza a crear. Para probar las ROM de MSX te recomendamos el emulador openMSX.</p>
     <a class="btn" href="https://github.com/msxnake/asmazing/releases/latest/download/AsmazingStudio.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Descargar .exe</a>
-    <div class="meta"><b>Juegos de ejemplo:</b> Pong, Brickstorm, COSMO NOVA (con oleadas y con formación), Gemfall y Jack Exploring: Dejavu, listos para abrir en el estudio y jugar con F5, y las ROM de COSMO NOVA en formación y Gemfall para MSX2 y MSX2+. <a href="https://github.com/msxnake/asmazing/releases/download/v0.1.3/juegos_asmazing_0.1.3.zip">Descargar los juegos (.zip, 248 KB)</a>.</div>
+    <div class="meta"><b>Juegos de ejemplo:</b> Pong, Brickstorm, COSMO NOVA, NOVA ARMADA, Gemfall y Jack Exploring: Dejavu, listos para abrir en el estudio y jugar con F5, y las ROM de NOVA ARMADA y Gemfall para MSX2 y MSX2+. <a href="https://github.com/msxnake/asmazing/releases/download/v0.1.3/juegos_asmazing_0.1.3.zip">Descargar los juegos (.zip, 249 KB)</a>.</div>
     <div class="meta"><b>¿Windows te avisa con SmartScreen?</b> Es normal: el .exe aún no lleva firma digital. Pulsa «Más información» y luego «Ejecutar de todas formas».</div>
     <div class="meta">¿Buscas una versión anterior? Están todas en el <a href="https://github.com/msxnake/asmazing/releases">historial de versiones</a>.</div>
   </div>
@@ -199,7 +199,7 @@ const tg=[
 ];
 $('tgts').innerHTML=tg.map(t=>`<div class="t"><img src="img/to_${t[0]}.png" alt="" width="72" height="72"><div><h3>${t[1]}</h3><p>${t[2]}</p></div></div>`).join('');
 $('kinds').innerHTML=['Plataformas y laberintos','Juegos de tablero','Aventuras gráficas','Cartas y juegos de mesa','Terreno destructible'].map(k=>`<span>${k}</span>`).join('');
-$('refs').innerHTML=['Pong','Brickstorm','COSMO NOVA','COSMO NOVA en formación','Gemfall','Jack Exploring: Dejavu'].map(r=>`<span>${r}</span>`).join('');
+$('refs').innerHTML=['Pong','Brickstorm','COSMO NOVA','NOVA ARMADA','Gemfall','Jack Exploring: Dejavu'].map(r=>`<span>${r}</span>`).join('');
 const games=[
   [['cosmonova_menu','cosmonova'],'MSX2 y MSX2+ · Shoot\'em up','COSMO NOVA','Shoot\'em up vertical: 8 oleadas de naves, power-ups de velocidad y doble disparo, y un jefe que baja disparando bolas de fotones.'],
   [['novaarmada_menu','novaarmada'],'MSX2 · Matamarcianos','NOVA ARMADA','La armada alienígena forma en lo alto de la pantalla y se mece; sus naves se lanzan en picado contra ti y vuelven a su hueco. Rondas sin fin y un jefe al final de cada una.'],
@@ -210,7 +210,7 @@ const games=[
 $('gamegrid').innerHTML=games.map(g=>`<div class="game"><div class="shots">${g[0].map(i=>`<img src="img/${i}.png" alt="Captura de ${g[2]} en openMSX" width="512" height="384" loading="lazy">`).join('')}</div><div><span class="tag">${g[1]}</span><h3>${g[2]}</h3><p>${g[3]}</p></div></div>`).join('');
 const log=[
   ['Dic 2026','Nombres nuevos y capturas','Los juegos de ejemplo estrenan nombre propio: COSMO NOVA, Gemfall y Brickstorm. Las capturas salen de sus ROM de MSX2 en openMSX.'],
-  ['Dic 2026','Juegos de ejemplo para descargar','Pong, Brickstorm, dos COSMO NOVA y Jack Exploring: Dejavu en un .zip, listos para abrir en el estudio y jugar, y una ROM de COSMO NOVA para MSX2 y MSX2+.'],
+  ['Dic 2026','Juegos de ejemplo para descargar','Pong, Brickstorm, COSMO NOVA, NOVA ARMADA y Jack Exploring: Dejavu en un .zip, listos para abrir en el estudio y jugar, y una ROM de NOVA ARMADA para MSX2 y MSX2+.'],
   ['Dic 2026','Nueva web','Estrenamos la web de Asmazing Studio con descarga directa para Windows.'],
   ['Nov 2026','Exportación web completa','Los cinco tipos de juego ya funcionan en el navegador, con sonido PSG emulado.'],
   ['2026','Nace Asmazing','El sucesor de Mideas se reescribe desde cero en Rust para unir lo mejor de MSX1, MSX2 y las plataformas modernas.']
