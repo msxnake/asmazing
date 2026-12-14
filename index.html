@@ -70,6 +70,8 @@ section{padding:88px 0}
 .game div{padding:20px 22px 24px}
 .game p{color:var(--soft);font-size:16px}
 .tag{display:inline-block;background:var(--cy);color:#0d0b26;font-weight:700;font-size:13px;border-radius:6px;padding:2px 8px;margin-bottom:10px}
+.gamegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.shots{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:#000}
 .soon{display:grid;place-content:center;text-align:center;gap:10px;padding:32px;border:3px dashed #3b3480;background:transparent}
 .soon p{max-width:22em}
 .refs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
@@ -89,7 +91,7 @@ section{padding:88px 0}
 footer{background:var(--deep);color:var(--soft);padding:36px 0;font-size:14px}
 footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
 footer img{height:26px;width:auto}
-@media(max-width:860px){.hero .w,.dl .w,.games{grid-template-columns:minmax(0,1fr)}.hero{padding-top:32px}.hero .w{gap:40px}nav .w{gap:16px}nav a{font-size:14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.targets{grid-template-columns:minmax(0,1fr)}.log li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(max-width:860px){.hero .w,.dl .w,.games,.gamegrid{grid-template-columns:minmax(0,1fr)}.hero{padding-top:32px}.hero .w{gap:40px}nav .w{gap:16px}nav a{font-size:14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.targets{grid-template-columns:minmax(0,1fr)}.log li{grid-template-columns:minmax(0,1fr);gap:2px}}
 @media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}.req li{grid-template-columns:minmax(0,1fr);gap:2px}nav .w{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;row-gap:8px;column-gap:18px;overflow:visible}nav .w::after{content:"";order:2;flex-basis:100%}nav .nav-btn{order:1}nav .o{order:3}}
 </style>
 </head>
@@ -136,7 +138,7 @@ footer img{height:26px;width:auto}
   <div class="games">
     <div class="game">
       <img src="img/dejavu.png" alt="Captura de Dejavu" width="520" height="396">
-      <div><span class="tag">MSX2 · En desarrollo</span><h3>Dejavu</h3><p>Plataformas por salas con puertas, banderas de control y peligros, compilado a ROM de MSX2.</p></div>
+      <div><span class="tag">MSX2 · En desarrollo</span><h3>Dejavu</h3><p>La continuación de <i>Jack Exploring</i>. Mira la sala con sus enemigos y peligros, memoriza el camino, graba tus movimientos a ciegas y deja que Jack los repita. 20 salas.</p></div>
     </div>
     <div class="game soon">
       <h3>Tu juego aquí</h3>
@@ -144,6 +146,7 @@ footer img{height:26px;width:auto}
       <div class="refs" id="refs"></div>
     </div>
   </div>
+  <div class="gamegrid" id="gamegrid"></div>
 </div></section>
 
 <section id="novedades"><div class="w">
@@ -156,7 +159,7 @@ footer img{height:26px;width:auto}
     <h2>Descarga Asmazing Studio</h2>
     <p>Descarga la última versión para Windows y empieza a crear. Para probar las ROM de MSX te recomendamos el emulador openMSX.</p>
     <a class="btn" href="https://github.com/msxnake/asmazing/releases/latest/download/AsmazingStudio.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Descargar .exe</a>
-    <div class="meta"><b>Juegos de ejemplo:</b> Pong, Arkanoid, Marcianos (con oleadas y con formación), Pozo de Gemas y Jack Exploring: Dejavu, listos para abrir en el estudio y jugar con F5, y las ROM de Marcianos en formación y Pozo de Gemas para MSX2 y MSX2+. <a href="https://github.com/msxnake/asmazing/releases/download/v0.1.3/juegos_asmazing_0.1.3.zip">Descargar los juegos (.zip, 248 KB)</a>.</div>
+    <div class="meta"><b>Juegos de ejemplo:</b> Pong, Brickstorm, COSMO NOVA (con oleadas y con formación), Gemfall y Jack Exploring: Dejavu, listos para abrir en el estudio y jugar con F5, y las ROM de COSMO NOVA en formación y Gemfall para MSX2 y MSX2+. <a href="https://github.com/msxnake/asmazing/releases/download/v0.1.3/juegos_asmazing_0.1.3.zip">Descargar los juegos (.zip, 248 KB)</a>.</div>
     <div class="meta"><b>¿Windows te avisa con SmartScreen?</b> Es normal: el .exe aún no lleva firma digital. Pulsa «Más información» y luego «Ejecutar de todas formas».</div>
     <div class="meta">¿Buscas una versión anterior? Están todas en el <a href="https://github.com/msxnake/asmazing/releases">historial de versiones</a>.</div>
   </div>
@@ -196,9 +199,17 @@ const tg=[
 ];
 $('tgts').innerHTML=tg.map(t=>`<div class="t"><img src="img/to_${t[0]}.png" alt="" width="72" height="72"><div><h3>${t[1]}</h3><p>${t[2]}</p></div></div>`).join('');
 $('kinds').innerHTML=['Plataformas y laberintos','Juegos de tablero','Aventuras gráficas','Cartas y juegos de mesa','Terreno destructible'].map(k=>`<span>${k}</span>`).join('');
-$('refs').innerHTML=['Pong','Arkanoid','Marcianos','Marcianos en formación','Pozo de Gemas','Jack Exploring: Dejavu'].map(r=>`<span>${r}</span>`).join('');
+$('refs').innerHTML=['Pong','Brickstorm','COSMO NOVA','COSMO NOVA en formación','Gemfall','Jack Exploring: Dejavu'].map(r=>`<span>${r}</span>`).join('');
+const games=[
+  [['cosmonova_menu','cosmonova'],'MSX2 y MSX2+ · Shoot\'em up','COSMO NOVA','Shoot\'em up vertical: 8 oleadas de naves, power-ups de velocidad y doble disparo, y un jefe que baja disparando bolas de fotones.'],
+  [['gemfall_menu','gemfall'],'MSX2 y MSX2+ · Puzle','Gemfall','Las gemas caen, las intercambias y, al alinear tres o más del mismo color, desaparecen y las de arriba bajan.'],
+  [['brickstorm'],'MSX2 · Rompeladrillos','Brickstorm','Pala, pelota y un muro de ladrillos: no dejes caer la pelota y rómpelos todos.'],
+  [['ruinas'],'MSX2 · Plataformas','Las Ruinas','Un explorador recorre 4 salas de ruinas con escaleras, monedas, caracoles, erizos y murciélagos, con su propia música.']
+];
+$('gamegrid').innerHTML=games.map(g=>`<div class="game"><div class="shots">${g[0].map(i=>`<img src="img/${i}.png" alt="Captura de ${g[2]} en openMSX" width="512" height="384" loading="lazy">`).join('')}</div><div><span class="tag">${g[1]}</span><h3>${g[2]}</h3><p>${g[3]}</p></div></div>`).join('');
 const log=[
-  ['Dic 2026','Juegos de ejemplo para descargar','Pong, Arkanoid, dos Marcianos y Jack Exploring: Dejavu en un .zip, listos para abrir en el estudio y jugar, y una ROM de Marcianos para MSX2 y MSX2+.'],
+  ['Dic 2026','Nombres nuevos y capturas','Los juegos de ejemplo estrenan nombre propio: COSMO NOVA, Gemfall y Brickstorm. Las capturas salen de sus ROM de MSX2 en openMSX.'],
+  ['Dic 2026','Juegos de ejemplo para descargar','Pong, Brickstorm, dos COSMO NOVA y Jack Exploring: Dejavu en un .zip, listos para abrir en el estudio y jugar, y una ROM de COSMO NOVA para MSX2 y MSX2+.'],
   ['Dic 2026','Nueva web','Estrenamos la web de Asmazing Studio con descarga directa para Windows.'],
   ['Nov 2026','Exportación web completa','Los cinco tipos de juego ya funcionan en el navegador, con sonido PSG emulado.'],
   ['2026','Nace Asmazing','El sucesor de Mideas se reescribe desde cero en Rust para unir lo mejor de MSX1, MSX2 y las plataformas modernas.']
