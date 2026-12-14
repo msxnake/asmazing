@@ -66,12 +66,12 @@ section{padding:88px 0}
 .kinds span{background:var(--deep);border-radius:999px;padding:8px 18px;font-weight:700;font-size:15px}
 .games{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:stretch}
 .game{background:var(--bg);border-radius:18px;overflow:hidden}
-.game img{width:100%;image-rendering:pixelated}
+.game img{width:100%;height:auto;image-rendering:pixelated}
 .game div{padding:20px 22px 24px}
 .game p{color:var(--soft);font-size:16px}
 .tag{display:inline-block;background:var(--cy);color:#0d0b26;font-weight:700;font-size:13px;border-radius:6px;padding:2px 8px;margin-bottom:10px}
 .gamegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
-.shots{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:#000}
+.shots{display:grid;align-items:start;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:#000}
 .soon{display:grid;place-content:center;text-align:center;gap:10px;padding:32px;border:3px dashed #3b3480;background:transparent}
 .soon p{max-width:22em}
 .refs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
@@ -204,7 +204,7 @@ const games=[
   [['cosmonova_menu','cosmonova'],'MSX2 y MSX2+ · Shoot\'em up','COSMO NOVA','Shoot\'em up vertical: 8 oleadas de naves, power-ups de velocidad y doble disparo, y un jefe que baja disparando bolas de fotones.'],
   [['gemfall_menu','gemfall'],'MSX2 y MSX2+ · Puzle','Gemfall','Las gemas caen, las intercambias y, al alinear tres o más del mismo color, desaparecen y las de arriba bajan.'],
   [['brickstorm'],'MSX2 · Rompeladrillos','Brickstorm','Pala, pelota y un muro de ladrillos: no dejes caer la pelota y rómpelos todos.'],
-  [['ruinas'],'MSX2 · Plataformas','Las Ruinas','Un explorador recorre 4 salas de ruinas con escaleras, monedas, caracoles, erizos y murciélagos, con su propia música.']
+  [['pong'],'MSX2 · Deportes','Pong','Dos palas y una pelota contra el ordenador: el rebote cambia según dónde golpee la pelota en la pala.']
 ];
 $('gamegrid').innerHTML=games.map(g=>`<div class="game"><div class="shots">${g[0].map(i=>`<img src="img/${i}.png" alt="Captura de ${g[2]} en openMSX" width="512" height="384" loading="lazy">`).join('')}</div><div><span class="tag">${g[1]}</span><h3>${g[2]}</h3><p>${g[3]}</p></div></div>`).join('');
 const log=[
