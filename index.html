@@ -70,6 +70,8 @@ section{padding:88px 0}
 .game div{padding:20px 22px 24px}
 .game p{color:var(--soft);font-size:16px}
 .tag{display:inline-block;background:var(--cy);color:#0d0b26;font-weight:700;font-size:13px;border-radius:6px;padding:2px 8px;margin-bottom:10px}
+.game .links{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px 16px}
+.game .links a{color:var(--yl);font-weight:700}
 .gamegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
 .shots{display:grid;align-items:start;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:#000}
 .soon{display:grid;place-content:center;text-align:center;gap:10px;padding:32px;border:3px dashed #3b3480;background:transparent}
@@ -202,14 +204,16 @@ $('tgts').innerHTML=tg.map(t=>`<div class="t"><img src="img/to_${t[0]}.png" alt=
 $('kinds').innerHTML=['Plataformas y laberintos','Juegos de tablero','Aventuras gráficas','Cartas y juegos de mesa','Terreno destructible'].map(k=>`<span>${k}</span>`).join('');
 $('refs').innerHTML=['Pong','Brickstorm','COSMO NOVA','NOVA ARMADA','Gemfall','Dejavu'].map(r=>`<span>${r}</span>`).join('');
 const games=[
+  [['maniacdriller_menu','maniacdriller'],'MSX2 y MSX2+ · Plataformas','MANIAC DRILLER','Un minero baja por una veta de cuatro pantallas: pica las losas agrietadas para abrir los pozos, esquiva a los murciélagos y recoge las doce gemas. Tres vidas, y su fantasma sube al cielo cuando pierdes una.<br><b>Teclas:</b> flechas para andar y trepar, Espacio para saltar (púlsalo otra vez en el aire para el doble salto) y M para cavar.','<a href="descargas/MANIAC_DRILLER_MSX2.rom" download>ROM para MSX2 (512 KB)</a><a href="descargas/maniac_driller_proyecto.zip" download>Proyecto de Asmazing (.zip, 84 KB)</a>'],
   [['cosmonova_menu','cosmonova'],'MSX2 y MSX2+ · Shoot\'em up','COSMO NOVA','Shoot\'em up vertical: 8 oleadas de naves, power-ups de velocidad y doble disparo, y un jefe que baja disparando bolas de fotones.'],
   [['novaarmada_menu','novaarmada'],'MSX2 · Matamarcianos','NOVA ARMADA','La armada alienígena forma en lo alto de la pantalla y se mece; sus naves se lanzan en picado contra ti y vuelven a su hueco. Rondas sin fin y un jefe al final de cada una.'],
   [['gemfall_menu','gemfall'],'MSX2 y MSX2+ · Puzle','Gemfall','Las gemas caen, las intercambias y, al alinear tres o más del mismo color, desaparecen y las de arriba bajan.'],
   [['brickstorm'],'MSX2 · Rompeladrillos','Brickstorm','Pala, pelota y un muro de ladrillos: no dejes caer la pelota y rómpelos todos.'],
   [['pong'],'MSX2 · Deportes','Pong','Dos palas y una pelota contra el ordenador: el rebote cambia según dónde golpee la pelota en la pala.']
 ];
-$('gamegrid').innerHTML=games.map(g=>`<div class="game"><div class="shots">${g[0].map(i=>`<img src="img/${i}.png" alt="Captura de ${g[2]} en openMSX" width="512" height="384" loading="lazy">`).join('')}</div><div><span class="tag">${g[1]}</span><h3>${g[2]}</h3><p>${g[3]}</p></div></div>`).join('');
+$('gamegrid').innerHTML=games.map(g=>`<div class="game"><div class="shots">${g[0].map(i=>`<img src="img/${i}.png" alt="Captura de ${g[2]} en openMSX" width="512" height="384" loading="lazy">`).join('')}</div><div><span class="tag">${g[1]}</span><h3>${g[2]}</h3><p>${g[3]}</p>${g[4]?`<p class="links">${g[4]}</p>`:''}</div></div>`).join('');
 const log=[
+  ['Dic 2026','MANIAC DRILLER','Nuevo juego de ejemplo: plataformas con un minero que pica el suelo. Descarga su ROM para MSX2 y MSX2+ y la carpeta del proyecto para abrirla en el estudio.'],
   ['Dic 2026','Nombres nuevos y capturas','Los juegos de ejemplo estrenan nombre propio: COSMO NOVA, Gemfall y Brickstorm. Las capturas salen de sus ROM de MSX2 en openMSX.'],
   ['Dic 2026','Juegos de ejemplo para descargar','Pong, Brickstorm, COSMO NOVA, NOVA ARMADA y Dejavu en un .zip, listos para abrir en el estudio y jugar, y una ROM de NOVA ARMADA para MSX2 y MSX2+.'],
   ['Dic 2026','Nueva web','Estrenamos la web de Asmazing Studio con descarga directa para Windows.'],
