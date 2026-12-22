@@ -9,7 +9,7 @@
 <meta property="og:url" content="https://asmazing.com/">
 <meta property="og:title" content="Asmazing Studio: crea tu juego 2D y juégalo en MSX, en la web y más allá">
 <meta property="og:description" content="Estudio gratuito para crear videojuegos 2D y exportarlos a MSX1, MSX2, HTML5 y Godot 4.">
-<meta property="og:image" content="https://asmazing.com/img/brutalsoccer_menu.png">
+<meta property="og:image" content="https://asmazing.com/img/maniacdriller_menu.png?v=900">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Asmazing Studio: diseña tu videojuego una vez y llévalo a MSX1, MSX2, la web o Godot 4. Descarga para Windows.">
@@ -118,8 +118,8 @@ footer img{height:26px;width:auto}
     <div class="meta">Gratuito · Windows 10 y 11 · Versión 0.1.6 · .zip de 14 MB</div>
   </div>
   <figure style="margin:0">
-    <div class="screen"><video id="herovid" src="video/brutal_soccer_gol_pele.mp4" poster="img/brutalsoccer_menu.png" width="1024" height="768" autoplay muted loop playsinline preload="auto" tabindex="0" title="Pulsa para pausar o seguir" aria-label="Vídeo de BRUTAL SOCCER: la portada, la elección entre Barça y Madrid, una jugada de pases que acaba en gol de Pelé y su repetición. Pulsa para pausar o seguir."></video></div>
-    <figcaption class="cap">BRUTAL SOCCER, fútbol para MSX2 y MSX2+ hecho con Asmazing, ejecutándose en openMSX. <a href="#brutalsoccer">Descarga la ROM</a></figcaption>
+    <div class="screen"><video id="herovid" src="video/maniac_driller.mp4" poster="img/maniacdriller_menu.png?v=900" width="1024" height="768" autoplay muted loop playsinline preload="auto" tabindex="0" title="Pulsa para pausar o seguir" aria-label="Vídeo de MANIAC DRILLER: la portada y una partida por la cueva de cristal, la mina inundada y el fondo de lava hasta llegar al cofre. Pulsa para pausar o seguir."></video></div>
+    <figcaption class="cap">MANIAC DRILLER, plataformas para MSX2 y MSX2+ hecho con Asmazing, ejecutándose en openMSX. <a href="#maniacdriller">Descarga la ROM</a></figcaption>
   </figure>
 </div></header>
 
@@ -141,9 +141,9 @@ footer img{height:26px;width:auto}
   <h2>Hechos con Asmazing</h2>
   <p class="lead">Juegos que se están creando con el estudio.</p>
   <div class="games">
-    <div class="game" id="brutalsoccer">
-      <div class="shots four"><img src="img/brutalsoccer_menu.png" alt="Portada de BRUTAL SOCCER en openMSX" width="512" height="384"><img src="img/brutalsoccer.png" alt="Partido de BRUTAL SOCCER en openMSX" width="512" height="384"><img src="img/brutalsoccer_gol.png?v=842" alt="Gol en BRUTAL SOCCER, con el texto «Gol gol gol de Pelé»" width="512" height="384"><img src="img/brutalsoccer_repeticion.png?v=842" alt="Repetición de un gol en BRUTAL SOCCER" width="512" height="384"></div>
-      <div><span class="tag">MSX2 y MSX2+ · Fútbol</span><h3>BRUTAL SOCCER</h3><p>Fútbol arcade, once contra once, a 60 imágenes por segundo: pases, tiros cruzados, cabezazos, segadas, faltas, lesiones, penaltis y repetición de los goles. Eliges Barça o Madrid y gana quien marque cinco.<br><b>Teclas:</b> flechas para moverte, Espacio para pasar o segar y M para tirar o esprintar.</p><p class="links"><a href="descargas/BRUTAL_SOCCER_MSX2.rom?v=865" download>ROM para MSX2 (256 KB)</a><a href="descargas/brutal_soccer_proyecto.zip" download>Proyecto de Asmazing (.zip, 3,7 MB)</a></p></div>
+    <div class="game" id="maniacdriller">
+      <div class="shots four"><img src="img/maniacdriller_menu.png?v=900" alt="Portada de MANIAC DRILLER en openMSX" width="512" height="384"><img src="img/maniacdriller_palancas.png?v=900" alt="Mina de cristal con dos palancas y una reja llena de gemas" width="512" height="384"><img src="img/maniacdriller.png?v=900" alt="El minero cava una veta de tierra junto a una araña" width="512" height="384"><img src="img/maniacdriller_lava.png?v=900" alt="Fondo de lava con un fantasma minero y una veta con gemas" width="512" height="384"></div>
+      <div><span class="tag">MSX2 y MSX2+ · Plataformas</span><h3>MANIAC DRILLER</h3><p>La aldea de Valderroca no puede pagar el tributo del conde, y Bruno, el minero, baja a la vieja mina a por 152 gemas y un cofre. Son 30 pantallas con vetas de tierra que se cavan, palancas que abren rejas, tuberías de vapor y murciélagos, topos, arañas y fantasmas.<br><b>Teclas:</b> flechas para andar y trepar, Espacio para saltar (otra vez en el aire, doble salto) y M para picar. Se pueden cambiar en el menú, y también va con joystick.<br><b>Probada</b> en openMSX con C-BIOS y con la BIOS de un Panasonic FS-A1WSX y de un Philips NMS 8250, y en un Omega MSX2+ real.</p><p class="links"><a href="descargas/MANIAC_DRILLER_MSX2.rom?v=900" download>ROM para MSX2 (1 MB)</a><a href="descargas/maniac_driller_proyecto.zip" download>Proyecto de la primera versión, de cuatro pantallas (.zip, 84 KB)</a></p></div>
     </div>
     <div class="game soon">
       <h3>Tu juego aquí</h3>
@@ -207,9 +207,9 @@ $('tgts').innerHTML=tg.map(t=>`<div class="t"><img src="img/to_${t[0]}.png" alt=
 $('kinds').innerHTML=['Plataformas y laberintos','Juegos de tablero','Aventuras gráficas','Cartas y juegos de mesa','Terreno destructible'].map(k=>`<span>${k}</span>`).join('');
 $('refs').innerHTML=['BRUTAL SOCCER','BRISA','Pong','Brickstorm','COSMO NOVA','NOVA ARMADA','Gemfall','Dejavu'].map(r=>`<span>${r}</span>`).join('');
 const games=[
+  [['brutalsoccer_menu','brutalsoccer','brutalsoccer_gol','brutalsoccer_repeticion'],'MSX2 y MSX2+ · Fútbol','BRUTAL SOCCER','Fútbol arcade, once contra once, a 60 imágenes por segundo: pases, tiros cruzados, cabezazos, segadas, faltas, lesiones, penaltis y repetición de los goles. Eliges Barça o Madrid y gana quien marque cinco.<br><b>Teclas:</b> flechas para moverte, Espacio para pasar o segar y M para tirar o esprintar.','<a href="descargas/BRUTAL_SOCCER_MSX2.rom?v=865" download>ROM para MSX2 (256 KB)</a><a href="descargas/brutal_soccer_proyecto.zip" download>Proyecto de Asmazing (.zip, 3,7 MB)</a>','brutalsoccer'],
   [['dejavu'],'MSX2 · En desarrollo','Dejavu','La continuación de <i>Jack Exploring</i>. Mira la sala con sus enemigos y peligros, memoriza el camino, graba tus movimientos a ciegas y deja que Jack los repita. 20 salas.'],
   [['brisa'],'MSX2 y MSX2+ · Habilidad','BRISA','Al estilo de Flappy Bird: bate las alas y cruza los huecos entre las columnas de cristal. Cada una suma un punto, hasta 99.<br><b>Teclas:</b> Espacio para empezar y para volar; suelta entre pulsaciones.<br><b>Probada</b> en openMSX con C-BIOS y con la BIOS de un Panasonic FS-A1WSX y de un Philips NMS 8250, y en un Omega MSX2+ real.','<a href="descargas/BRISA_MSX2.rom?v=865" download>ROM para MSX2 (128 KB)</a><a href="descargas/brisa_proyecto.zip" download>Proyecto de Asmazing (.zip, 18 KB)</a>'],
-  [['maniacdriller_menu','maniacdriller'],'MSX2 y MSX2+ · Plataformas','MANIAC DRILLER','Un minero baja por una veta de cuatro pantallas: pica las losas agrietadas para abrir los pozos, esquiva a los murciélagos y recoge las doce gemas. Tres vidas, y su fantasma sube al cielo cuando pierdes una.<br><b>Teclas:</b> flechas para andar y trepar, Espacio para saltar (púlsalo otra vez en el aire para el doble salto) y M para cavar.','<a href="descargas/MANIAC_DRILLER_MSX2.rom?v=865" download>ROM para MSX2 (512 KB)</a><a href="descargas/maniac_driller_proyecto.zip" download>Proyecto de Asmazing (.zip, 84 KB)</a>'],
   [['cosmonova_menu','cosmonova'],'MSX2 y MSX2+ · Shoot\'em up','COSMO NOVA','Shoot\'em up vertical: 8 oleadas de naves, power-ups de velocidad y doble disparo, y un jefe que baja disparando bolas de fotones.<br><b>Teclas:</b> flechas para mover la nave y Espacio para empezar y disparar.<br><b>Probada</b> en openMSX con C-BIOS y con la BIOS de un Panasonic FS-A1WSX y de un Philips NMS 8250, y en un Omega MSX2+ real.','<a href="descargas/COSMO_NOVA_MSX2.rom?v=866" download>ROM para MSX2 (256 KB)</a>'],
   [['snake_menu','snake'],'MSX2 y MSX2+ · Habilidad','SERPENTINA','El Snake de siempre: come manzanas, crece y no choques con el muro ni con tu cuerpo. Cada manzana da 10 puntos y la serpiente va cada vez más deprisa. Tres vidas.<br><b>Teclas:</b> flechas para girar y Espacio para elegir en el menú.<br><b>Probada</b> en openMSX con C-BIOS y con la BIOS de un Panasonic FS-A1WSX y de un Philips NMS 8250, y en un Omega MSX2+ real.','<a href="descargas/SERPENTINA_MSX2.rom?v=868" download>ROM para MSX2 (128 KB)</a>'],
   [['novaarmada_menu','novaarmada'],'MSX2 · Matamarcianos','NOVA ARMADA','La armada alienígena forma en lo alto de la pantalla y se mece; sus naves se lanzan en picado contra ti y vuelven a su hueco. Rondas sin fin y un jefe al final de cada una.'],
@@ -217,8 +217,9 @@ const games=[
   [['brickstorm'],'MSX2 · Rompeladrillos','Brickstorm','Pala, pelota y un muro de ladrillos: no dejes caer la pelota y rómpelos todos.'],
   [['pong'],'MSX2 · Deportes','Pong','Dos palas y una pelota contra el ordenador: el rebote cambia según dónde golpee la pelota en la pala.']
 ];
-$('gamegrid').innerHTML=games.map(g=>`<div class="game"><div class="shots">${g[0].map(i=>`<img src="img/${i}.png" alt="Captura de ${g[2]} en openMSX" width="512" height="384" loading="lazy">`).join('')}</div><div><span class="tag">${g[1]}</span><h3>${g[2]}</h3><p>${g[3]}</p>${g[4]?`<p class="links">${g[4]}</p>`:''}</div></div>`).join('');
+$('gamegrid').innerHTML=games.map(g=>`<div class="game"${g[5]?` id="${g[5]}"`:''}><div class="shots${g[0].length===4?' four':''}">${g[0].map(i=>`<img src="img/${i}.png" alt="Captura de ${g[2]} en openMSX" width="512" height="384" loading="lazy">`).join('')}</div><div><span class="tag">${g[1]}</span><h3>${g[2]}</h3><p>${g[3]}</p>${g[4]?`<p class="links">${g[4]}</p>`:''}</div></div>`).join('');
 const log=[
+  ['Dic 2026','MANIAC DRILLER, ampliado','De cuatro pantallas a 30: cueva de cristal, mina inundada y fondo de lava, con tierra que se cava, palancas, bichos nuevos, historia y controles a tu gusto. ROM nueva para MSX2 y MSX2+, probada en un Omega MSX2+ real.'],
   ['Dic 2026','SERPENTINA','Un Snake para MSX2 y MSX2+: descarga su ROM, probada con BIOS de verdad.'],
   ['Dic 2026','ROM de COSMO NOVA','El shoot\'em up vertical ya se puede descargar en ROM para MSX2 y MSX2+, probada con BIOS de verdad.'],
   ['Dic 2026','Asmazing Studio 0.1.6 y ROM corregidas','Las ROM fijan su propia pila al arrancar: las de antes se colgaban en un MSX real con MegaFlashROM y Nextor. Todas las ROM de la web están rehechas y probadas con BIOS de verdad y en un Omega MSX2+.'],
