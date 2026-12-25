@@ -11,10 +11,11 @@ AUTOR
 Web: https://asmazing.com
 
 
-DOS VERSIONES
--------------
-NORMAL, la del MSX2, y ENHANCED, con los gráficos rehechos a 4 veces más
-resolución. Se juega igual en las dos. Se cambia con izquierda o derecha en la
+TRES VERSIONES
+--------------
+NORMAL, la del MSX2; ENHANCED, con los gráficos rehechos a 4 veces más
+resolución; y ARCADE, con pixel art de recreativa de los 90 dibujado con IA
+(Nano Banana, de Google). Se juega igual en las tres. Se cambia con izquierda o derecha en la
 portada, o con F2 en plena partida.
 
 
@@ -49,7 +50,7 @@ scripts/ajustes.gd ... tiempos, distancias y probabilidades
 scripts/main.gd ...... la pantalla, los mandos y el sonido
 scripts/vista.gd ..... lo que se ve en cada paso
 scripts/normal.gd .... el dibujo de NORMAL
-scripts/mejorada.gd .. el dibujo de ENHANCED
+scripts/mejorada.gd .. el dibujo de ENHANCED y ARCADE
 data/partido.json .... tablas, nombres y posiciones
 assets/ .............. los gráficos y el sonido
 
