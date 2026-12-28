@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Peras</title>
+<style>
+  html, body { margin: 0; background: #1e1e24; color: #ddd; font-family: sans-serif; }
+  main { display: flex; flex-direction: column; align-items: center; gap: 0.5em; padding: 1em; }
+  canvas { width: min(100vw - 2em, 768px, (100vh - 7em) * var(--forma, 1.3333)); height: auto; image-rendering: pixelated; background: #000; }
+  #mejorada { width: min(100vw - 2em, 1024px, (100vh - 8em) * var(--proporcion, 1.3333)); image-rendering: auto; }
+  canvas[hidden] { display: none; }
+  #estado { font-size: 0.9em; min-height: 1.2em; }
+  #teclas, #sonido { font-size: 0.9em; text-align: center; }
+  canvas, #cruz, #botones { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+  .con-mando canvas { width: min(100vw - 2em, 768px, (100vh - 11em) * var(--forma, 1.3333)); }
+  .con-mando #mejorada { width: min(100vw - 2em, 1024px, (100vh - 12em) * var(--proporcion, 1.3333)); }
+  #mando { display: flex; justify-content: space-between; align-items: center; gap: 1em; width: min(100vw - 2em, 768px); }
+  #mando [hidden] { display: none; }
+  #cruz { display: grid; grid-template: repeat(3, 3.4rem) / repeat(3, 3.4rem); }
+  #botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; margin: 0 auto; }
+  #mando button { font: bold 1.1rem sans-serif; color: #fff; background: #3a3a48; border: 2px solid #6a6a80; border-radius: 0.6rem; padding: 0; }
+  #mando button.bajo { background: #6a6a80; }
+  #mando .arriba { grid-area: 1 / 2; } #mando .izquierda { grid-area: 2 / 1; }
+  #mando .derecha { grid-area: 2 / 3; } #mando .abajo { grid-area: 3 / 2; }
+  #mando .redondo { width: 3.6rem; height: 3.6rem; border-radius: 50%; }
+  #mando .ancho { min-width: 8rem; height: 2.8rem; padding: 0 1rem; }
+  #cruz:not([hidden]) + #botones { margin: 0; max-width: 8.6rem; }
+  /* Un móvil tumbado: los botones, a los lados (Sketch 11 §3.13). */
+  @media (orientation: landscape) and (max-height: 480px) {
+    .con-mando main { display: grid; grid-template-columns: auto auto auto; justify-content: center; align-items: center; gap: 0.5em; padding: 0.4em; }
+    .con-mando canvas, .con-mando #mejorada { width: min(100vw - 21rem, (100vh - 3em) * var(--forma, 1.3333)); grid-area: 1 / 2; }
+    .con-mando #mando { display: contents; }
+    .con-mando #cruz { grid-area: 1 / 1; }
+    .con-mando #botones { grid-area: 1 / 3; max-width: 8.6rem; }
+    .con-mando #teclas, .con-mando #estado, .con-mando #sonido { display: none; }
+    .con-mando #version { grid-column: 1 / 4; justify-self: center; }
+  }
+  #error { color: #fc5554; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="pantalla" width="256" height="192"></canvas>
+  <div id="mando"><div id="cruz" hidden></div><div id="botones" hidden></div></div>
+  <button id="version" type="button" hidden></button>
+  <div id="estado"></div>
+  <div id="error" hidden></div>
+  <div id="teclas"></div>
+  <div id="sonido"></div>
+</main>
+<script src="mideas.js"></script>
+</body>
+</html>

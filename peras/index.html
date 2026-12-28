@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Peras, para José María Jiménez</title>
+<link rel="icon" type="image/png" href="icono.png">
+<style>
+  :root { --noche: #120d18; --panel: #1d1626; --oro: #ffd23c; --crema: #fff2dc; --cielo: #8fd0ea; --madera: #7a4320; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--noche); color: var(--crema); font: 18px/1.6 "Trebuchet MS", "Segoe UI", sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 20px 64px; }
+  img { display: block; width: 100%; height: auto; }
+  .portada { border: 3px solid var(--madera); }
+  h1 { font-size: 34px; line-height: 1.2; margin: 32px 0 12px; color: var(--oro); text-wrap: balance; }
+  h2 { font-size: 23px; margin: 44px 0 10px; color: var(--oro); }
+  p, li { max-width: 66ch; }
+  a { color: var(--cielo); }
+  .jugar { display: flex; flex-wrap: wrap; gap: 14px; margin: 26px 0 10px; }
+  .boton { flex: 1 1 280px; padding: 16px 20px; text-decoration: none; background: var(--panel); border: 2px solid var(--madera); color: var(--crema); }
+  .boton b { display: block; font-size: 21px; color: var(--oro); }
+  .boton.principal { background: var(--oro); border-color: var(--oro); color: #3a2006; }
+  .boton.principal b { color: #3a2006; }
+  .boton:hover, .boton:focus-visible { outline: 3px solid var(--cielo); outline-offset: 3px; }
+  .capturas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 18px; }
+  kbd { font: inherit; font-weight: bold; padding: 1px 8px; border: 1px solid var(--madera); background: var(--panel); }
+</style>
+</head>
+<body>
+<main>
+  <img class="portada" src="portada.jpg" width="1024" height="768" alt="Portada de Peras: el recolector con una pera en la mano, una pera dorada enorme y una pera morada con cuernos">
+  <h1>José María, aquí tienes tus Peras</h1>
+  <p>Son las dieciséis cuevas de tu listado de <i>MSX Club</i> 43, de 1988, con tus reglas y tu nombre en la portada y en los créditos. Todavía no está publicado: esta página es para que lo juegues tú primero y me digas qué te parece.</p>
+
+  <div class="jugar">
+    <a class="boton principal" href="jugar/"><b>Jugar a la versión nueva</b>Para ordenador, con teclado o mando</a>
+    <a class="boton" href="msx/"><b>Jugar a la versión MSX2</b>También en el móvil</a>
+  </div>
+  <p>La primera vez, la versión nueva tarda un poco en abrirse.</p>
+
+  <h2>Cómo se juega</h2>
+  <ul>
+    <li><kbd>Flechas</kbd> para andar y subir por las escaleras.</li>
+    <li><kbd>Espacio</kbd> para empezar y para curar las peras moradas a distancia.</li>
+    <li><kbd>F2</kbd>, en la versión nueva, cambia entre los gráficos nuevos y los del MSX2, incluso a media partida.</li>
+  </ul>
+  <div class="capturas">
+    <img loading="lazy" src="cueva_7.jpg" width="640" height="480" alt="Una cueva granate de la versión nueva, con antorchas y peras en las repisas">
+    <img loading="lazy" src="msx2.png" width="512" height="384" alt="La cueva 1 en la versión de MSX2">
+  </div>
+
+  <h2>Lo que he cambiado de tu juego</h2>
+  <ul>
+    <li>Se juegan las dieciséis cuevas. El salto al final en la cueva 11, que era un resto de tus pruebas, ya no está.</li>
+    <li>El recolector se mueve de forma continua, no casilla a casilla, y puede salir de una escalera por el lado si hay suelo.</li>
+    <li>En cuatro mapas hay algún peldaño más, porque había fosos de los que no se podía salir. En uno de ellos he subido una pera una casilla.</li>
+    <li>Las peras venenosas ya no caen donde es imposible alcanzarlas: todas las cuevas tienen solución.</li>
+    <li>Los gráficos, la música y los efectos son nuevos.</li>
+  </ul>
+
+  <h2>En un MSX de verdad</h2>
+  <p>Si tienes un MSX2 o un MSX2+, puedes probar la <a href="peras.rom" download>ROM de Peras</a> (512 KB, ASCII16).</p>
+
+  <h2>Tú decides</h2>
+  <p>El juego será siempre gratis. Si quieres cambiar algo, o prefieres que no salga, dímelo y lo hago. Gracias por escribirlo entonces y por dejarme rehacerlo ahora.</p>
+  <p>Jordi, ASMAZING</p>
+</main>
+</body>
+</html>
