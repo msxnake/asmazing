@@ -86,6 +86,10 @@ section{padding:88px 0}
 .log li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:22px 0;border-top:2px solid #2e2873}
 .log time{font:800 18px "Baloo 2",sans-serif;color:var(--yl)}
 .log p{color:var(--soft);margin-top:4px}
+.log li[hidden]{display:none}
+.mas{font:700 17px "Baloo 2",sans-serif;color:var(--ink);background:var(--pan);border:2px solid #3b3480;border-radius:999px;padding:10px 24px 8px;min-height:48px;margin-top:12px;cursor:pointer}
+.mas:hover{border-color:var(--yl);color:var(--yl)}
+.mas:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
 .dl{background:linear-gradient(135deg,#1f9fd0,#3dd8f7 45%,#ffd23a);color:#140f36}
 .dl .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
 .dl p{font-size:18px;margin-bottom:28px;max-width:30em}
@@ -183,6 +187,7 @@ footer img{height:26px;width:auto}
 <section id="novedades"><div class="w">
   <h2>Novedades</h2>
   <ul class="log" id="log"></ul>
+  <button class="mas" id="logmas" type="button" aria-controls="log" aria-expanded="false" hidden></button>
 </div></section>
 
 <section id="descarga" class="dl"><div class="w">
@@ -266,7 +271,12 @@ const log=[
   ['Nov 2026','Exportación web completa','Los cinco tipos de juego ya funcionan en el navegador, con sonido PSG emulado.'],
   ['2026','Nace Asmazing','El sucesor de Mideas se reescribe desde cero en Rust para unir lo mejor de MSX1, MSX2 y las plataformas modernas.']
 ];
-$('log').innerHTML=log.map(l=>`<li><time>${l[0]}</time><div><h3>${l[1]}</h3><p>${l[2]}</p></div></li>`).join('');
+const LOG_VISIBLES=3;
+$('log').innerHTML=log.map((l,i)=>`<li${i<LOG_VISIBLES?'':' hidden'}><time>${l[0]}</time><div><h3>${l[1]}</h3><p>${l[2]}</p></div></li>`).join('');
+const mas=$('logmas'),viejas=[...$('log').children].slice(LOG_VISIBLES);
+const rotulo=abierto=>{mas.setAttribute('aria-expanded',abierto);mas.textContent=abierto?'Ver menos':`Ver ${viejas.length} novedades más`};
+rotulo(false);mas.hidden=!viejas.length;
+mas.onclick=()=>{const abrir=mas.getAttribute('aria-expanded')!=='true';viejas.forEach(li=>li.hidden=!abrir);rotulo(abrir);if(!abrir)$('novedades').scrollIntoView()};
 }
 
 (()=>{const v=document.getElementById('herovid');if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.autoplay=false;v.pause()}const t=()=>v.paused?v.play():v.pause();v.onclick=t;v.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();t()}}})();
