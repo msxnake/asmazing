@@ -3,8 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Peras, para José María Jiménez</title>
+<title>Peras, el juego de José María Jiménez</title>
+<meta name="description" content="Peras, de José María Jiménez, salió como listado en MSX Club 43 en 1988. Vuelve gratis, en el navegador y en ROM para MSX2.">
+<link rel="canonical" href="https://asmazing.com/peras/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asmazing.com/peras/">
+<meta property="og:title" content="Peras, el juego de José María Jiménez, vuelve 38 años después">
+<meta property="og:description" content="Dieciséis cuevas en 10,5 KB de BASIC, publicadas en MSX Club en 1988. Gratis, en el navegador y para MSX2.">
+<meta property="og:image" content="https://asmazing.com/peras/portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="icono.png">
 <style>
   :root { --noche: #120d18; --panel: #1d1626; --oro: #ffd23c; --crema: #fff2dc; --cielo: #8fd0ea; --madera: #7a4320; }
@@ -24,14 +31,16 @@
   .boton.principal b { color: #3a2006; }
   .boton:hover, .boton:focus-visible { outline: 3px solid var(--cielo); outline-offset: 3px; }
   .capturas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 18px; }
+  video { display: block; width: 100%; max-width: 380px; height: auto; aspect-ratio: 9/16; margin: 18px auto 0; border: 3px solid var(--madera); background: #000; }
   kbd { font: inherit; font-weight: bold; padding: 1px 8px; border: 1px solid var(--madera); background: var(--panel); }
 </style>
 </head>
 <body>
 <main>
   <img class="portada" src="portada.jpg" width="1024" height="768" alt="Portada de Peras: el recolector con una pera en la mano, una pera dorada enorme y una pera morada con cuernos">
-  <h1>José María, aquí tienes tus Peras</h1>
-  <p>Son las dieciséis cuevas de tu listado de <i>MSX Club</i> 43, de 1988, con tus reglas y tu nombre en la portada y en los créditos. Todavía no está publicado: esta página es para que lo juegues tú primero y me digas qué te parece.</p>
+  <h1>Peras, el juego de José María Jiménez</h1>
+  <p>En julio de 1988, <i>Peras</i> era el primer programa que anunciaba la portada de <i>MSX Club</i> 43. José María Jiménez lo había escrito en BASIC, línea a línea, y le cupieron dieciséis cuevas, música y presentación en 10,5 KB: menos que casi cualquier foto que lleves hoy en el móvil.</p>
+  <p>Treinta y ocho años después su juego vuelve, con su permiso y gratis.</p>
 
   <div class="jugar">
     <a class="boton principal" href="jugar/"><b>Jugar a la versión nueva</b>Para ordenador, con teclado o mando</a>
@@ -39,10 +48,19 @@
   </div>
   <p>La primera vez, la versión nueva tarda un poco en abrirse.</p>
 
+  <h2>Lo que hizo en 1988</h2>
+  <ul>
+    <li><b>Dibujó las cuevas con letras.</b> En el listado, cada fila es una línea de texto: <code>a</code> y <code>b</code> son ladrillos, y <code>h</code>, una escalera.</li>
+    <li><b>Aprovechó cada mapa.</b> Seis planos dan para dieciséis cuevas, y las peras se reparten al azar: ninguna partida es igual.</li>
+    <li><b>Lo hizo para que otros lo teclearan.</b> Ocupa 339 líneas impresas en la revista, que cada lector copiaba a mano para poder jugar.</li>
+  </ul>
+  <video src="peras.mp4" poster="peras_video.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="Vídeo de Peras: la portada de MSX Club 43, el listado de José María Jiménez, su juego de 1988, la versión nueva y el juego en un MSX2+ de verdad. Tiene música y sonido."></video>
+
   <h2>Cómo se juega</h2>
   <ul>
     <li><kbd>Flechas</kbd> para andar y subir por las escaleras.</li>
-    <li><kbd>Espacio</kbd> para empezar y para curar las peras moradas a distancia.</li>
+    <li><kbd>Espacio</kbd> para empezar y para curar las peras moradas a distancia. Si las tocas sin curar, pierdes una vida.</li>
+    <li>Recoge las 16 peras de cada cueva antes de quedarte sin aire.</li>
     <li><kbd>F2</kbd>, en la versión nueva, cambia entre los gráficos nuevos y los del MSX2, incluso a media partida.</li>
   </ul>
   <div class="capturas">
@@ -50,21 +68,25 @@
     <img loading="lazy" src="msx2.png" width="512" height="384" alt="La cueva 1 en la versión de MSX2">
   </div>
 
-  <h2>Lo que he cambiado de tu juego</h2>
+  <h2>Qué hay de nuevo</h2>
   <ul>
-    <li>Se juegan las dieciséis cuevas. El salto al final en la cueva 11, que era un resto de tus pruebas, ya no está.</li>
-    <li>El recolector se mueve de forma continua, no casilla a casilla, y puede salir de una escalera por el lado si hay suelo.</li>
-    <li>En cuatro mapas hay algún peldaño más, porque había fosos de los que no se podía salir. En uno de ellos he subido una pera una casilla.</li>
-    <li>Las peras venenosas ya no caen donde es imposible alcanzarlas: todas las cuevas tienen solución.</li>
+    <li>Son sus dieciséis cuevas, en su orden, con algún peldaño más para moverse mejor.</li>
+    <li>El recolector anda y sube de forma continua, con las reglas de su programa.</li>
     <li>Los gráficos, la música y los efectos son nuevos.</li>
   </ul>
 
-  <h2>En un MSX de verdad</h2>
-  <p>Si tienes un MSX2 o un MSX2+, puedes probar la <a href="peras.rom" download>ROM de Peras</a> (512 KB, ASCII16).</p>
+  <h2 id="descargas">Descargas</h2>
+  <ul>
+    <li><a href="../descargas/PERAS_MSX2.rom" download>ROM para MSX2 y MSX2+</a> (512 KB, ASCII16). Para un MSX de verdad o para el emulador openMSX.</li>
+    <li><a href="../descargas/peras.html" download>Versión nueva en un solo archivo HTML</a> (39 MB). Se abre con doble clic y se juega sin conexión.</li>
+    <li><a href="../descargas/peras_proyecto.zip" download>Proyecto de Asmazing</a> (.zip, 72 KB). Para abrirlo en Asmazing Studio 0.1.8, cambiar los dibujos o las cuevas y sacar tu propia ROM.</li>
+    <li><a href="../descargas/peras_godot.zip" download>Proyecto de Godot 4.7</a> (.zip, 6,5 MB). La versión nueva, con su código.</li>
+  </ul>
 
-  <h2>Tú decides</h2>
-  <p>El juego será siempre gratis. Si quieres cambiar algo, o prefieres que no salga, dímelo y lo hago. Gracias por escribirlo entonces y por dejarme rehacerlo ahora.</p>
-  <p>Jordi, ASMAZING</p>
+  <h2>Quién lo ha hecho</h2>
+  <p>Juego original: José María Jiménez, <i>MSX Club</i> 43 (1988). Adaptación: Jordi Sala, con <a href="https://asmazing.com/">Asmazing</a>. Es gratis y lo será siempre.</p>
+  <p>Si te gusta, sígueme en <a href="https://www.youtube.com/@msxnake">YouTube</a>, <a href="https://www.instagram.com/asmazing.msx/">Instagram</a>, <a href="https://www.tiktok.com/@jordi.sala6">TikTok</a> o <a href="https://x.com/msxnake">X</a> para ver los próximos.</p>
 </main>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "988bcbc03c7045988711e5188ad11562"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -77,7 +77,7 @@ section{padding:88px 0}
 .shots{display:grid;align-items:start;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:#000}
 .shots.four{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}
 .edshot{margin:40px 0 0;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;align-items:center}.edshot img{width:100%;height:auto;border-radius:14px;display:block}.edshot h3{margin-bottom:10px}.edshot p{color:var(--soft)}@media(max-width:860px){.edshot{grid-template-columns:minmax(0,1fr)}}
-.anuncio{background:var(--deep)}.anuncio .w{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:48px;align-items:center}.anuncio .screen video{image-rendering:auto;aspect-ratio:16/9}.anuncio h2{color:var(--yl);font-size:clamp(38px,5vw,64px)}.anuncio p{color:var(--soft);font-size:18px;margin-bottom:16px}.anuncio p b{color:var(--ink)}.anuncio .pronto{display:inline-block;font:800 20px "Baloo 2",sans-serif;background:var(--yl);color:#1d1440;border-radius:8px;padding:6px 18px 3px}@media(max-width:860px){.anuncio .w{grid-template-columns:minmax(0,1fr);gap:32px}}
+.anuncio{background:var(--deep)}.anuncio .w{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:48px;align-items:center}.anuncio .screen video{image-rendering:auto;aspect-ratio:16/9}.anuncio h2{color:var(--yl);font-size:clamp(38px,5vw,64px)}.anuncio p{color:var(--soft);font-size:18px;margin-bottom:16px}.anuncio p b{color:var(--ink)}.anuncio .pronto{display:inline-block;font:800 20px "Baloo 2",sans-serif;background:var(--yl);color:#1d1440;border-radius:8px;padding:6px 18px 3px}.peras .w{grid-template-columns:minmax(0,340px) minmax(0,1fr)}.anuncio .bajar{margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:16px;font-weight:700}.peras .screen{max-width:340px;width:100%;margin:0 auto}.peras .screen video{aspect-ratio:9/16;display:block;width:100%;height:auto}@media(max-width:860px){.anuncio .w{grid-template-columns:minmax(0,1fr);gap:32px}}
 .soon{display:grid;place-content:center;text-align:center;gap:10px;padding:32px;border:3px dashed #3b3480;background:transparent}
 .soon p{max-width:22em}
 .refs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
@@ -128,6 +128,18 @@ footer img{height:26px;width:auto}
     <figcaption class="cap">MANIAC DRILLER, plataformas para MSX2 y MSX2+ hecho con Asmazing, ejecutándose en openMSX. <a href="#maniacdriller">Descarga la ROM</a></figcaption>
   </figure>
 </div></header>
+
+<section id="peras" class="anuncio peras"><div class="w">
+  <div class="screen"><video src="peras/peras.mp4" poster="peras/peras_video.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="Vídeo de Peras: el juego que José María Jiménez publicó en 1988 y su versión de hoy. Tiene música y sonido."></video></div>
+  <div>
+    <h2>Peras</h2>
+    <p><b>El juego de José María Jiménez vuelve, 38 años después.</b> En 1988 lo escribió en BASIC, dibujó las cuevas con letras y le cupo todo en 10,5 KB. Salió en la portada de <i>MSX Club</i> 43.</p>
+    <p>Recoge las peras de 16 cuevas antes de quedarte sin aire. Las moradas son veneno: cúralas a distancia. Con F2, en plena partida, cambias entre los gráficos nuevos y los del MSX2.</p>
+    <p>Gratis, en el navegador y en ROM para MSX2 y MSX2+.</p>
+    <a class="btn" href="peras/">Jugar a Peras</a>
+    <p class="bajar"><a href="descargas/PERAS_MSX2.rom" download>ROM para MSX2 (512 KB)</a><a href="descargas/peras.html" download>Un solo archivo HTML (39 MB)</a><a href="descargas/peras_proyecto.zip" download>Proyecto de Asmazing (.zip, 72 KB)</a><a href="descargas/peras_godot.zip" download>Proyecto de Godot (.zip, 6,5 MB)</a></p>
+  </div>
+</div></section>
 
 <section id="enginykids" class="anuncio"><div class="w">
   <div class="screen"><video src="video/enginy_kids.mp4" poster="img/enginykids.jpg" width="1280" height="720" controls playsinline preload="none" aria-label="Anuncio de Enginy Kids: una máquina en cadena que falla por una pieza, el cambio de gráficos con F2 y la última pantalla. Tiene música y sonido."></video></div>
@@ -251,6 +263,7 @@ const games=[
 ];
 $('gamegrid').innerHTML=games.map(g=>`<div class="game"${g[5]?` id="${g[5]}"`:''}><div class="shots${g[0].length===4?' four':''}">${g[0].map(i=>`<img src="img/${i}.png" alt="Captura de ${g[2]} en openMSX" width="512" height="384" loading="lazy">`).join('')}</div><div><span class="tag">${g[1]}</span><h3>${g[2]}</h3><p>${g[3]}</p>${g[4]?`<p class="links">${g[4]}</p>`:''}</div></div>`).join('');
 const log=[
+  ['Dic 2026','Peras, de José María Jiménez','Dieciséis cuevas que en 1988 cupieron en 10,5 KB de BASIC, publicadas en <i>MSX Club</i> 43. Vuelven con el permiso de su autor, y gratis. <a href="peras/">Juega en el navegador</a> o descárgalo en ROM para MSX2, en un solo archivo HTML, o como proyecto de Asmazing o de Godot.'],
   ['Dic 2026','Asmazing Studio 0.1.8','El mismo juego en dos versiones para la web: la del MSX y otra a cuatro veces más detalle, con luces. Además: páginas para jugar con el dedo o el ratón, portadas que parpadean, música de Vortex Tracker en la ROM, aviso de bordes que no casan y canciones de la IA que se retocan en el editor.'],
   ['Dic 2026','Enginy Kids, próximamente','Un puzle de máquinas en cadena para MSX2, con 50 pantallas y versión ENHANCED. <a href="#enginykids">Mira el anuncio</a>.'],
   ['Dic 2026','BRUTAL SOCCER estrena grafismo ARCADE','Un tercer juego de gráficos, con pixel art de recreativa de los 90, para el mismo partido: <a href="#brutalsoccer_arcade">mira la comparación</a> o <a href="jugar/brutal_soccer/">juega aquí</a>.'],
