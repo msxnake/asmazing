@@ -121,7 +121,7 @@ footer img{height:26px;width:auto}
     <h1>Diseña tu juego una vez. Juégalo en MSX, en la web y más allá.</h1>
     <p>Asmazing Studio es un estudio completo para crear videojuegos 2D: dibujas, construyes las salas, das vida a los personajes y lo exportas a MSX1, MSX2, HTML5 o Godot 4. Es el sucesor de Mideas, reescrito desde cero en Rust.</p>
     <a class="btn" href="#descarga"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Descargar para Windows</a>
-    <div class="meta">Gratuito · Windows 10 y 11 · Versión 0.1.8 · .zip de 16 MB</div>
+    <div class="meta">Gratuito · Windows 10 y 11 · Versión 0.1.9 · .zip de 17 MB</div>
   </div>
   <figure style="margin:0">
     <div class="screen"><video id="herovid" src="video/dejavu_new_era.mp4?v=4" poster="img/dejavunewera_portada.png?v=2" width="1024" height="768" autoplay muted loop playsinline preload="auto" tabindex="0" title="Pulsa para pausar o seguir" aria-label="Vídeo de Dejavu New Era: la presentación, con el alma que llega tarde, y la primera sala entera sin un fallo, con Jack corriendo, haciendo el dash y la patada en el aire y su reflejo arriba. Pulsa para pausar o seguir."></video></div>
@@ -209,9 +209,9 @@ footer img{height:26px;width:auto}
   <div>
     <h2>Descarga Asmazing Studio</h2>
     <p>Descarga la última versión para Windows y empieza a crear. Para probar las ROM de MSX te recomendamos el emulador openMSX.</p>
-    <a class="btn" href="https://github.com/msxnake/asmazing/releases/download/v0.1.8/AsmazingStudio_0.1.8.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Descargar (.zip)</a>
+    <a class="btn" href="https://github.com/msxnake/asmazing/releases/download/v0.1.9/AsmazingStudio_0.1.9.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Descargar (.zip)</a>
     <div class="meta">Descomprímelo en una carpeta: trae el estudio <b>AsmazingStudio.exe</b>, el compilador <b>mideas.exe</b> y el motor web <b>mideas_web.wasm</b>, que tienen que ir juntos. Para crear ROM de MSX necesitas también Java y el ensamblador <b>Glass 0.7</b> (<a href="https://www.grauw.nl/etc/msx/glass.jar">descargar glass.jar</a>); indica dónde están en Proyecto &gt; «Configurar herramientas…». Usa la 0.7: con la 0.5 que aparece como versión publicada en la página de Glass, las ROM no compilan.</div>
-    <div class="meta"><b>Juegos de ejemplo:</b> Pong, Brickstorm, COSMO NOVA, NOVA ARMADA, Gemfall, Dejavu, BRISA y MANIAC DRILLER, listos para abrir en el estudio y jugar con F5; BRUTAL SOCCER, que se edita en el estudio y se juega en la ROM; y las ROM de MANIAC DRILLER, BRUTAL SOCCER, BRISA, NOVA ARMADA y Gemfall para MSX2 y MSX2+. <a href="https://github.com/msxnake/asmazing/releases/download/v0.1.8/juegos_asmazing_0.1.8.zip">Descargar los juegos (.zip, 3 MB)</a>.</div>
+    <div class="meta"><b>Juegos de ejemplo:</b> Pong, Brickstorm, COSMO NOVA, NOVA ARMADA, Gemfall, Dejavu, BRISA y MANIAC DRILLER, listos para abrir en el estudio y jugar con F5; BRUTAL SOCCER, que se edita en el estudio y se juega en la ROM; y las ROM de MANIAC DRILLER, BRUTAL SOCCER, BRISA, NOVA ARMADA y Gemfall para MSX2 y MSX2+. <a href="https://github.com/msxnake/asmazing/releases/download/v0.1.9/juegos_asmazing_0.1.9.zip">Descargar los juegos (.zip, 3 MB)</a>.</div>
     <div class="meta"><b>¿Windows te avisa con SmartScreen?</b> Es normal: el .exe aún no lleva firma digital. Pulsa «Más información» y luego «Ejecutar de todas formas».</div>
     <div class="meta">¿Buscas una versión anterior? Están todas en el <a href="https://github.com/msxnake/asmazing/releases">historial de versiones</a>.</div>
   </div>
@@ -266,6 +266,7 @@ const games=[
 ];
 $('gamegrid').innerHTML=games.map(g=>`<div class="game"${g[5]?` id="${g[5]}"`:''}><div class="shots${g[0].length===4?' four':''}">${g[0].map(i=>`<img src="img/${i}.png" alt="Captura de ${g[2]} en openMSX" width="512" height="384" loading="lazy">`).join('')}</div><div><span class="tag">${g[1]}</span><h3>${g[2]}</h3><p>${g[3]}</p>${g[4]?`<p class="links">${g[4]}</p>`:''}</div></div>`).join('');
 const log=[
+  ['Dic 2026','Asmazing Studio 0.1.9','Carreteras con curvas y bordes en diagonal, rampas en la ROM de MSX2, ROM más rápidas, teclado de piano para oír las muestras y menos avisos falsos.'],
   ['Dic 2026','Dejavu New Era','Jack y su reflejo, que repite tu camino un momento después: 30 salas en tres mundos para MSX2 y MSX2+. <a href="#dejavunewera">Descarga la ROM</a>, gratis.'],
   ['Dic 2026','Peras, de José María Jiménez','Dieciséis cuevas que en 1988 cupieron en 10,5 KB de BASIC, publicadas en <i>MSX Club</i> 43. Vuelven con el permiso de su autor, y gratis. <a href="peras/">Juega en el navegador</a> o descárgalo en ROM para MSX2, en un solo archivo HTML, o como proyecto de Asmazing o de Godot.'],
   ['Dic 2026','Asmazing Studio 0.1.8','El mismo juego en dos versiones para la web: la del MSX y otra a cuatro veces más detalle, con luces. Además: páginas para jugar con el dedo o el ratón, portadas que parpadean, música de Vortex Tracker en la ROM, aviso de bordes que no casan y canciones de la IA que se retocan en el editor.'],
