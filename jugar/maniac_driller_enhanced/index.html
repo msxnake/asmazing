@@ -92,6 +92,11 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+<link rel="manifest" href="juego.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Maniac Driller">
 <style>#status-splash{image-rendering:pixelated}</style><script>addEventListener('DOMContentLoaded',()=>{const i=document.getElementById('status-splash');if(!i)return;const f=()=>{const d=devicePixelRatio||1,s=Math.max(1,Math.floor(Math.min(innerWidth*d/256,innerHeight*d/208)))/d;i.style.cssText='position:absolute;margin:0;max-width:none;max-height:none;object-fit:fill;inset:auto;width:'+256*s+'px;height:'+208*s+'px;left:'+(innerWidth-256*s)/2+'px;top:'+(innerHeight-208*s)/2+'px'};f();addEventListener('resize',f)})</script>
 	</head>
 	<body>
@@ -111,7 +116,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":9801144,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":9807716,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
