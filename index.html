@@ -136,7 +136,9 @@ footer img{height:26px;width:auto}
     <p><b>Jordi Sala lo hizo en BASIC en 1989. Ahora vuelve, para MSX2.</b> Los mismos laberintos, con dibujos nuevos y música.</p>
     <p>Coge seis esferas para abrir la salida. Sube escaleras, empuja rocas y abre paso con el pico, pero no te entretengas: el minotauro te busca.</p>
     <p>Está hecho con Asmazing y ya ha corrido en un MSX2+ de verdad.</p>
-    <span class="pronto">Próximamente</span>
+    <p><b>Teclas:</b> flechas para moverte, subir y bajar, y Espacio para el pico y los muros. También va con joystick.</p>
+    <p style="margin-top:14px"><a class="btn" href="descargas/MINOTAURO_MSX2.rom" download>Descargar la ROM</a></p>
+    <p class="links">ROM para MSX2 y MSX2+ (512 KB, ASCII16), gratis.</p>
   </div>
 </div></section>
 
@@ -273,7 +275,7 @@ const games=[
 ];
 $('gamegrid').innerHTML=games.map(g=>`<div class="game"${g[5]?` id="${g[5]}"`:''}><div class="shots${g[0].length===4?' four':''}">${g[0].map(i=>`<img src="img/${i}.png" alt="Captura de ${g[2]} en openMSX" width="512" height="384" loading="lazy">`).join('')}</div><div><span class="tag">${g[1]}</span><h3>${g[2]}</h3><p>${g[3]}</p>${g[4]?`<p class="links">${g[4]}</p>`:''}</div></div>`).join('');
 const log=[
-  ['Ene 2027','El laberinto del Minotauro, próximamente','Un juego en BASIC de 1989 que vuelve para MSX2, con dibujos nuevos y música. <a href="#minotauro">Mira el vídeo</a>.'],
+  ['Ene 2027','El laberinto del Minotauro, ya disponible','Un juego en BASIC de 1989 que vuelve para MSX2, con dibujos nuevos y música. <a href="#minotauro">Descarga la ROM</a>, gratis.'],
   ['Dic 2026','Ahora también en tableta y móvil','<a href="jugar/dejavu_new_era/">Dejavu New Era Enhanced</a>, <a href="jugar/maniac_driller_enhanced/">MANIAC DRILLER Enhanced</a> y <a href="peras/">Peras</a> ya tienen botones en la pantalla. Con el del televisor los juegas con los gráficos del MSX, como en una tele de tubo. Para verlos a pantalla completa en un iPad, abre el juego en Safari y elige Compartir y «Añadir a pantalla de inicio».'],
   ['Dic 2026','Dejavu New Era Enhanced','Tu alma repite tus pasos: tu compañero eres tú, con los gráficos rehechos. <a href="jugar/dejavu_new_era/">Juega en el navegador</a>.'],
   ['Dic 2026','Asmazing Studio 0.1.10','Abrir un juego con muchas salas y un personaje con carrera o dash ya es casi inmediato: antes podía tardar casi un minuto.'],
